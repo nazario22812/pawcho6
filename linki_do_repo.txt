@@ -1,0 +1,4 @@
+Nazarii Kravchenko sprawozdanie lab5
+
+dockerhub: https://hub.docker.com/repository/docker/topytka/lab5/general
+github: https://github.com/nazario22812/Docker_lab5_repo
